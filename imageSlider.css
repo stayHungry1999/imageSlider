@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@1,100..900&display=swap");
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0px;
+  padding: 0px;
+  /* box-sizing: border-box; */
+}
+
+body {
+  border: 2px solid blue;
+  min-height: 100vh;
+  /* background: linear-gradient(
+    45deg,
+    rgb(153, 147, 147),
+    white,
+    rgb(221, 218, 218),
+    white
+  ); */
+  /* background: url("https://img.freepik.com/free-vector/autumn-leaves-wallpaper_23-2148619743.jpg?semt=ais_hybrid&w=740&q=80"),
+    url("https://wallpapers.com/images/hd/blank-white-background-xbsfzsltjksfompa.jpg"); */
+  background: linear-gradient(
+    30deg,
+    #ffd58b,
+    rgba(255, 255, 255, 0.884),
+    #f8ecaa,
+    #ffeed0dc,
+    rgba(255, 255, 255, 0.884),
+    #ffee8c
+  );
+
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-blend-mode: multiply;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#heading {
+  font-size: 50px;
+  padding: 10px;
+  text-align: center;
+  color: rgb(34, 24, 24);
+  text-decoration: underline 4px solid rgb(36, 15, 15);
+  margin-left: 60px;
+  text-shadow: 3px 3px #d8d3d3, /* Red shadow layer */ 5px 5px #c6c6d1; /* Blue shadow layer */
+
+  /* color: transparent; */
+}
+#Description {
+  font-weight: 400;
+  font-size: large;
+}
+#lastLine {
+  text-align: center;
+  margin-left: 40px;
+  font-size: larger;
+  color: rgb(34, 24, 24);
+}
+#Ingridients {
+  color: black;
+  font-size: 25px;
+  font-weight: 700;
+  /* font-family: "Poppins", sans-serif; */
+  margin-left: 80px;
+}
+#Description {
+  margin-left: 20px;
+}
+.card-list .card-item .card-link {
+  user-select: none;
+  /* border: 2px solid red; */
+  width: 400px;
+  display: block;
+  text-decoration: none;
+  list-style-type: none;
+  /* background: linear-gradient(
+      45deg,
+      rgb(119, 119, 233),
+      rgb(221, 212, 212),
+      skyblue
+    ); */
+
+  /* background: url("https://thumbs.dreamstime.com/b/pink-white-gradient-soft-background-pastel-color-light-smooth-simple-plain-banner-187064635.jpg"); */
+
+  background: url("CardBackgroundImage.webp");
+  border-radius: 15px;
+  padding: 10px;
+  /* box-shadow: h-offset v-offset blur-radius spread-radius color inset; */
+  box-shadow: 12px 12px 10px 5px rgb(17, 16, 16);
+}
+.card-list .card-link .card-image {
+  width: 100%;
+  /* aspect-ratio: 16/9; */
+  /* object-fit: cover; */
+  border-radius: 12px;
+}
+.card-list .card-link .badge {
+  font-weight: 600;
+  margin: 2px;
+  font-size: large;
+  border-radius: 10px;
+  justify-content: center;
+  background-color: rgb(223, 190, 255);
+  text-align: center;
+}
+.card-list .card-link .card-title {
+  font-size: 1.5rem;
+  color: rgb(39, 7, 7);
+}
+.card-list .card-link .card-button {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  margin: 10px 0px 5px;
+  /* border: 2px solid black; */
+  transform: rotate(-45deg);
+  cursor: pointer;
+  background: none;
+  transition: 1.5s ease;
+}
+.card-list .card-link:hover .card-button {
+  background: rgb(35, 35, 80);
+  color: white;
+}
+.card-item:hover {
+  border-radius: 10px;
+}
+.card-list {
+  display: flex;
+  justify-items: center;
+  margin-left: 420px;
+}
+.card-wrapper {
+  max-width: 1100px;
+  margin: 0px 60px 35px;
+  padding: 20px 10px;
+  overflow: hidden;
+}
+.card-wrapper .swiper-pagination-bullet {
+  height: 20px;
+  width: 20px;
+  opacity: 0.5;
+  background: #2d47b1;
+}
+.card-wrapper .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+.card-wrapper .swiper-slider-button {
+  color: #2d47b1;
+  margin-top: -35px;
+}
